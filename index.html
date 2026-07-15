@@ -1665,6 +1665,8 @@ script.onload=()=>{
 
 connectSupabase();
 
+alert("تم تحميل مكتبة Supabase");
+
 };
 
 document.head.appendChild(script);
@@ -1680,6 +1682,7 @@ document.head.appendChild(script);
 
 function connectSupabase(){
 
+alert("دخلنا connectSupabase");
 
 supabase=
 
@@ -1954,7 +1957,13 @@ text
 
 =========================*/
 
-loadSupabase();
+alert("قبل loadSupabase");
+
+async function loadSupabase(){
+
+alert("دخلنا loadSupabase");
+
+...
 
 /*==================================================
 AI ENGINE
