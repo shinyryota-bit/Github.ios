@@ -1691,12 +1691,13 @@ SUPABASE_KEY
 
 );
 
-
 console.log("Supabase Connected");
 
-testSupabase();
+alert("وصلنا إلى connectSupabase");
 
 toast("تم الاتصال بقاعدة البيانات.");
+
+testSupabase();
 
 }
 
@@ -7277,8 +7278,6 @@ AIBrain.permissions.createRole(
 
 );
 
-
-
 console.log(
 
 "Permission Manager Ready"
@@ -7287,22 +7286,22 @@ console.log(
 
 async function testSupabase(){
 
-const { data, error } =
-await supabase
+alert("بدأ اختبار Supabase");
+
+const { data, error } = await supabase
 .from("messages")
 .select("*")
 .limit(1);
 
-console.log("DATA:", data);
-console.log("ERROR:", error);
-
 if(error){
 
-alert("❌ فشل الاتصال");
+alert(error.message);
 
 }else{
 
-alert("✅ تم الاتصال بنجاح");
+alert("الاتصال ناجح");
+
+alert(JSON.stringify(data));
 
 }
 
